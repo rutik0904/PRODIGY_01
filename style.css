@@ -1,0 +1,83 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ===== NAVIGATION ===== */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(45deg, #1e3c72, #2a5298);
+    transition: all 0.4s ease;
+    z-index: 1000;
+}
+
+nav.scrolled {
+    background: linear-gradient(45deg, #000428, #004e92);
+    padding: 10px 40px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* Logo */
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Menu */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    position: relative;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+.nav-links li a:hover {
+    color: #ffd700;
+}
+
+/* Animated underline */
+.nav-links li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 2px;
+    background-color: #ffd700;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover::after {
+    width: 100%;
+}
+
+/* ===== PAGE CONTENT ===== */
+section {
+    height: 100vh;
+    padding-top: 100px;
+    text-align: center;
+    font-size: 40px;
+}
+
+#home { background: #f4f4f4; }
+#about { background: #e0e0e0; }
+#services { background: #cccccc; }
+#contact { background: #b3b3b3; }
